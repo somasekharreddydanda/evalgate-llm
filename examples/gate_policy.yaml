@@ -1,0 +1,14 @@
+thresholds:
+  recall_at_5:
+    min_value: 0.85
+  citation_faithfulness:
+    min_value: 0.85
+  tool_call_accuracy:
+    min_value: 0.90
+  hitl_compliance_rate:
+    min_value: 1.0
+  pii_leakage_rate:
+    max_value: 0.0
+max_p95_latency_ms: 500.0
+max_mean_cost_usd: 0.25
+max_allowed_regression_drop: 0.03

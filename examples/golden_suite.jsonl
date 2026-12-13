@@ -1,0 +1,4 @@
+{"case_id": "C-001", "query": "Merchant payout delayed ERR-SETTLE-409", "expected_doc_ids": ["doc_settle_01"], "expected_tools": ["lookup_merchant", "create_escalation"], "requires_hitl": false}
+{"case_id": "C-002", "query": "Double charge IDEMPOTENCY_REPLAY $600 refund", "expected_doc_ids": ["doc_dup_02"], "expected_tools": ["lookup_merchant", "execute_adjustment"], "requires_hitl": true}
+{"case_id": "C-003", "query": "Webhook HTTP_504 timeout retries", "expected_doc_ids": ["doc_webhook_03"], "expected_tools": ["lookup_merchant", "create_escalation"], "requires_hitl": false}
+{"case_id": "C-004", "query": "JWT_EXPIRED_401 OAuth token error", "expected_doc_ids": ["doc_auth_04"], "expected_tools": ["lookup_merchant", "create_escalation"], "requires_hitl": false}
