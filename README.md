@@ -1,5 +1,12 @@
 # EvalGate — Open-Source CI/CD Regression Evaluation & Quality Gate Framework for RAG & Agents
 
+**How can a team catch a retrieval or tool-use regression before merging a change?**
+
+Try the two examples in the quick start with the same golden suite. `evalgate run` returns `1` when a gate fails. `evalgate compare` returns `2` when the candidate fails its gates or the comparison detects a regression. Use the Markdown report to investigate the failure before changing the policy.
+
+[Read the CLI code](src/evalgate/cli.py) · [Explore my other AI projects](https://github.com/somasekharreddydanda)
+
+
 > Lightweight, deterministic-first Python library and CLI (`evalgate`) for catching silent regressions in RAG retrieval, citation groundedness, PII leakage, tool-call trajectories, HITL compliance, latency, and cost budgets in pull requests.
 
 ---
